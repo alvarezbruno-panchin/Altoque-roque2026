@@ -1,0 +1,55 @@
+﻿
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al toque Roque</title>
+    <link rel="icon" type="image/png" href="imagenes/logo.png">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body class="login-body">
+    <header>
+        <a class="marca" href="index.html" aria-label="Al toque Roque, inicio">
+            <span class="logo-marca"><img src="imagenes/3.png" alt=""></span>
+            <h1>Al toque Roque</h1>
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="carrito.html">Carrito</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="login-shell">
+        <section class="login-card">
+            <div class="login-brand">
+                <span class="brand-badge">A</span>
+                <div>
+                    <p class="eyebrow">Bienvenido</p>
+                    <h1>Al toque Roque</h1>
+                </div>
+            </div>
+
+            <p class="login-text">Accede para continuar con tus compras y guardar tu carrito.</p>
+
+            <form id="login-form" class="login-form">
+                <button id="btnLogin" type="button" class="btn-google">
+                    <span class="google-mark">G</span>
+                    Ingresar con Google
+                </button>
+                <button id="btnLogout" type="button" class="btn-logout" style="display:none">Salir</button>
+                <span id="usuario" class="usuario"></span>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <h2>Información de contacto</h2>
+        <p>Av. Siempre Viva 550</p>
+        <p>+54 9 351 3325737</p>
+        <p>Desarrolladores: Bruno Alvarez y Hilaria Barreto</p>
+    </footer>
+
+    <script type="module" src="./login.js"></script>
+</body>
+</html>
